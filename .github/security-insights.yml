@@ -6,6 +6,14 @@ header:
   comment: |
     Security Insights metadata for the OpenTelemetry Go repository. This file
     is maintained with the repository and follows the schema 2.0 format.
+    Legacy metadata retained from the schema 1.0 manifest: Dependabot,
+    Renovatebot, and OpenTelemetrybot automated changes are accepted;
+    third-party packages are used and dependency lifecycle is governed by
+    CONTRIBUTING.md. The repository has no formal threat model or self-
+    assessment. OSS-Fuzz integration is documented at
+    https://github.com/google/oss-fuzz/tree/f0f9b221190c6063a773bea606d192ebfc3d00cf/projects/opentelemetry-go.
+    Dependency manifests are the root and module go.mod files listed in the
+    repository history for v1.37.0; the current release is v1.48.0.
 
 project:
   name: OpenTelemetry Go
@@ -78,6 +86,30 @@ repository:
   distribution-points:
     - uri: pkg:golang/go.opentelemetry.io/otel
       comment: Go module and submodules published at pkg.go.dev.
+    - uri: pkg:golang/go.opentelemetry.io/otel/bridge/opencensus
+    - uri: pkg:golang/go.opentelemetry.io/otel/bridge/opencensus/test
+    - uri: pkg:golang/go.opentelemetry.io/otel/bridge/opentracing
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/stdout/stdoutmetric
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/stdout/stdouttrace
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/zipkin
+    - uri: pkg:golang/go.opentelemetry.io/otel/metric
+    - uri: pkg:golang/go.opentelemetry.io/otel/sdk
+    - uri: pkg:golang/go.opentelemetry.io/otel/sdk/metric
+    - uri: pkg:golang/go.opentelemetry.io/otel/trace
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/prometheus
+    - uri: pkg:golang/go.opentelemetry.io/otel/log
+    - uri: pkg:golang/go.opentelemetry.io/otel/log/logtest
+    - uri: pkg:golang/go.opentelemetry.io/otel/sdk/log
+    - uri: pkg:golang/go.opentelemetry.io/otel/sdk/log/logtest
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp
+    - uri: pkg:golang/go.opentelemetry.io/otel/exporters/stdout/stdoutlog
+    - uri: pkg:golang/go.opentelemetry.io/otel/schema
     - uri: https://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.48.0
       comment: Latest OpenTelemetry Go release (v1.48.0).
   security:
