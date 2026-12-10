@@ -1,0 +1,161 @@
+header:
+  schema-version: 2.0.0
+  last-updated: '2026-12-10'
+  last-reviewed: '2026-12-10'
+  url: https://github.com/open-telemetry/opentelemetry-go/blob/main/.github/security-insights.yml
+  comment: |
+    Security Insights metadata for the OpenTelemetry Go repository. This file
+    is maintained with the repository and follows the schema 2.0 format.
+
+project:
+  name: OpenTelemetry Go
+  homepage: https://opentelemetry.io/
+  administrators:
+    - name: Damien Mathieu
+      affiliation: OpenTelemetry
+      social: https://github.com/dmathieu
+    - name: David Ashpole
+      affiliation: OpenTelemetry
+      social: https://github.com/dashpole
+    - name: Robert Pajak
+      affiliation: OpenTelemetry
+      social: https://github.com/pellared
+    - name: Sam Xie
+      affiliation: OpenTelemetry
+      social: https://github.com/XSAM
+    - name: Tyler Yahn
+      affiliation: OpenTelemetry
+      social: https://github.com/MrAlias
+  documentation:
+    quickstart-guide: https://opentelemetry.io/docs/instrumentation/go/
+    code-of-conduct: https://github.com/open-telemetry/.github/blob/main/CODE_OF_CONDUCT.md
+    release-process: https://github.com/open-telemetry/opentelemetry-go/blob/main/RELEASING.md
+  repositories:
+    - name: opentelemetry-go
+      url: https://github.com/open-telemetry/opentelemetry-go
+      comment: Core OpenTelemetry Go repository.
+  vulnerability-reporting:
+    reports-accepted: true
+    bug-bounty-available: false
+    contact:
+      name: OpenTelemetry security team
+      email: cncf-opentelemetry-security@lists.cncf.io
+      primary: true
+    policy: https://github.com/open-telemetry/opentelemetry-go/security/policy
+
+repository:
+  url: https://github.com/open-telemetry/opentelemetry-go
+  status: active
+  bug-fixes-only: false
+  accepts-change-request: true
+  accepts-automated-change-request: true
+  core-team:
+    - name: Damien Mathieu
+      affiliation: OpenTelemetry
+      social: https://github.com/dmathieu
+    - name: David Ashpole
+      affiliation: OpenTelemetry
+      social: https://github.com/dashpole
+    - name: Robert Pajak
+      affiliation: OpenTelemetry
+      social: https://github.com/pellared
+    - name: Sam Xie
+      affiliation: OpenTelemetry
+      social: https://github.com/XSAM
+    - name: Tyler Yahn
+      affiliation: OpenTelemetry
+      social: https://github.com/MrAlias
+  documentation:
+    contributing-guide: https://github.com/open-telemetry/opentelemetry-go/blob/main/CONTRIBUTING.md
+    security-policy: https://github.com/open-telemetry/opentelemetry-go/security/policy
+    dependency-management-policy: https://github.com/open-telemetry/opentelemetry-go/blob/main/CONTRIBUTING.md
+  license:
+    url: https://github.com/open-telemetry/opentelemetry-go/blob/main/LICENSE
+    expression: Apache-2.0
+  release:
+    changelog: https://github.com/open-telemetry/opentelemetry-go/blob/v1.48.0/CHANGELOG.md
+    automated-pipeline: true
+  distribution-points:
+    - uri: pkg:golang/go.opentelemetry.io/otel
+      comment: Go module and submodules published at pkg.go.dev.
+    - uri: https://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.48.0
+      comment: Latest OpenTelemetry Go release (v1.48.0).
+  security:
+    assessments:
+      self:
+        comment: No formal self-assessment has been published yet.
+      third-party:
+        - evidence: https://7asecurity.com/reports/pentest-report-opentelemetry.pdf
+          date: '2023-01-01'
+          comment: Independent penetration test; no critical vulnerabilities were found for this repository.
+    tools:
+      - name: Dependabot
+        type: SCA
+        version: latest
+        rulesets:
+          - built-in
+        results:
+          ci:
+            name: Dependabot alerts
+            location: https://github.com/open-telemetry/opentelemetry-go/security/dependabot
+            predicate-uri: https://github.com/ossf/security-insights
+        integration:
+          adhoc: false
+          ci: true
+          release: true
+      - name: golangci-lint
+        type: SAST
+        version: latest
+        rulesets:
+          - built-in
+        results:
+          ci:
+            name: golangci-lint CI results
+            location: https://github.com/open-telemetry/opentelemetry-go/actions
+            predicate-uri: https://github.com/ossf/security-insights
+        integration:
+          adhoc: false
+          ci: true
+          release: true
+      - name: OSS-Fuzz
+        type: Fuzzing
+        version: latest
+        rulesets:
+          - default
+        results: {}
+        integration:
+          adhoc: false
+          ci: false
+          release: false
+      - name: CodeQL
+        type: SAST
+        version: latest
+        rulesets:
+          - default
+        results:
+          ci:
+            name: CodeQL CI results
+            location: https://github.com/open-telemetry/opentelemetry-go/security/code-scanning
+            predicate-uri: https://github.com/ossf/security-insights
+        integration:
+          adhoc: false
+          ci: true
+          release: true
+      - name: govulncheck
+        type: SCA
+        version: latest
+        rulesets:
+          - default
+        results:
+          ci:
+            name: govulncheck CI results
+            location: https://github.com/open-telemetry/opentelemetry-go/actions
+            predicate-uri: https://github.com/ossf/security-insights
+        integration:
+          adhoc: false
+          ci: true
+          release: true
+    champions:
+      - name: OpenTelemetry security team
+        email: cncf-opentelemetry-security@lists.cncf.io
+        primary: true
