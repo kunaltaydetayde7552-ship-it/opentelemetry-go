@@ -277,3 +277,27 @@ dependencies:
   env-dependencies-policy:
     policy-url: https://github.com/open-telemetry/opentelemetry-go/blob/main/CONTRIBUTING.md
     comment: See contributing policy for environment usage.
+
+# Legacy links retained verbatim from the schema-1 manifest. These immutable
+# references preserve the historical evidence and documentation locations that
+# do not have dedicated schema-2 fields.
+legacy-metadata:
+  historical-documentation:
+    - https://github.com/open-telemetry/.github/blob/ffa15f76b65ec7bcc41f6a0b277edbb74f832206/CODE_OF_CONDUCT.md
+    - https://github.com/open-telemetry/opentelemetry-go/blob/69e81088ad40f45a0764597326722dea8f3f00a8/CHANGELOG.md
+    - https://github.com/open-telemetry/opentelemetry-go/blob/69e81088ad40f45a0764597326722dea8f3f00a8/CONTRIBUTING.md
+    - https://github.com/open-telemetry/opentelemetry-go/blob/69e81088ad40f45a0764597326722dea8f3f00a8/LICENSE
+    - https://github.com/open-telemetry/opentelemetry-go/blob/69e81088ad40f45a0764597326722dea8f3f00a8/RELEASING.md
+    - https://pkg.go.dev/go.opentelemetry.io/otel
+  security-assessment:
+    auditor-url: https://7asecurity.com
+    report-url: https://7asecurity.com/reports/pentest-report-opentelemetry.pdf
+  tool-evidence:
+    dependabot-url: https://github.com/dependabot
+    golangci-lint-url: https://github.com/golangci/golangci-lint
+    oss-fuzz-url: https://github.com/google/oss-fuzz
+    oss-fuzz-project-url: https://github.com/google/oss-fuzz/tree/f0f9b221190c6063a773bea606d192ebfc3d00cf/projects/opentelemetry-go
+    codeql-url: https://github.com/github/codeql
+    codeql-workflow-url: https://github.com/open-telemetry/opentelemetry-go/blob/d5b5b059849720144a03ca5c87561bfbdb94011/.github/workflows/codeql-analysis.yml
+    govulncheck-url: https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck
+    govulncheck-workflow-url: https://github.com/open-telemetry/opentelemetry-go/blob/v1.37.0/.github/workflows/ci.yml
