@@ -124,6 +124,8 @@ repository:
       - name: Dependabot
         type: SCA
         version: latest
+        tool-url: https://github.com/dependabot
+        comment: Automated dependency updates.
         rulesets:
           - built-in
         results:
@@ -138,6 +140,8 @@ repository:
       - name: golangci-lint
         type: SAST
         version: latest
+        tool-url: https://github.com/golangci/golangci-lint
+        comment: Static analysis in CI.
         rulesets:
           - built-in
         results:
@@ -152,9 +156,16 @@ repository:
       - name: OSS-Fuzz
         type: Fuzzing
         version: latest
+        tool-url: https://github.com/google/oss-fuzz
+        comment: >-
+          OpenTelemetry Go is integrated with OSS-Fuzz for continuous fuzz
+          testing. See
+          https://github.com/google/oss-fuzz/tree/f0f9b221190c6063a773bea606d192ebfc3d00cf/projects/opentelemetry-go
+          for more details.
         rulesets:
           - default
-        results: {}
+        results:
+          project-url: https://github.com/google/oss-fuzz/tree/f0f9b221190c6063a773bea606d192ebfc3d00cf/projects/opentelemetry-go
         integration:
           adhoc: false
           ci: false
@@ -162,6 +173,12 @@ repository:
       - name: CodeQL
         type: SAST
         version: latest
+        tool-url: https://github.com/github/codeql
+        comment: >-
+          CodeQL static analysis is run in CI for all commits and pull requests
+          to detect security vulnerabilities in the Go source code. See
+          https://github.com/open-telemetry/opentelemetry-go/blob/d5b5b059849720144a03ca5c87561bfbdb940119/.github/workflows/codeql-analysis.yml
+          for workflow details.
         rulesets:
           - default
         results:
@@ -176,6 +193,12 @@ repository:
       - name: govulncheck
         type: SCA
         version: latest
+        tool-url: https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck
+        comment: >-
+          govulncheck is run in CI to detect known vulnerabilities in Go
+          modules and code paths. See
+          https://github.com/open-telemetry/opentelemetry-go/blob/v1.37.0/.github/workflows/ci.yml
+          for workflow configuration.
         rulesets:
           - default
         results:
